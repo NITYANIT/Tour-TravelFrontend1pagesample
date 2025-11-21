@@ -1,0 +1,62 @@
+body{
+    
+    color: black;
+    background-image: url("travelbg.jpg");
+    background-size: cover;
+}
+.body:hover{
+    font-weight: bolder;
+}
+
+h1{
+    margin: 0;
+    color: rgb(240, 243, 240);
+    font-family: "Mate SC", serif;
+    font-weight: 800;
+  font-style:normal;
+  justify-content:flex-start;
+  text-decoration: underline;
+}
+
+.logo{
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: rgb(232, 236, 239);
+    text-transform: uppercase;
+}
+
+.logo span{
+    color:orange;
+}
+video{
+   object-position:right;
+}
+
+h2{
+    font-size:xx-large;
+    color: rgb(8, 8, 8);
+}
+p{
+    font-style: italic;
+    color: rgb(8, 10, 12);
+}
+.header{
+    text-align:end
+  
+}
+.img{
+  float: right;
+    
+}
+nav{
+    
+    height: 10vh;
+    display: flex;
+    justify-content: right;
+}
+li{
+    color: black;
+    display:inline;
+    padding: 30px;
+    font-weight:bolder;
+}
